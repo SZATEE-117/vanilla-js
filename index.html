@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess The Number | SZATEE CODE CRAFT</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="dark">
+    <header class="app-header">
+      <h1>Guess The Number</h1>
+      <p>Interactive JavaScript game built with HTML, CSS & Vanilla JS</p>
+
+      <button class="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <main class="container">
+      <nav class="navbar">
+        <button class="btn-primary again">Again!</button>
+        <span>(Between 1 and 20)</span>
+      </nav>
+
+      <section class="hero">
+        <h2>Guess My Number!</h2>
+        <div class="number-box">?</div>
+      </section>
+
+      <section class="game">
+        <div class="input-area">
+          <input type="number" class="guess-input" placeholder="Enter number" />
+          <button class="btn check">Check</button>
+        </div>
+
+        <div class="status">
+          <p class="message">Start guessing...</p>
+          <ul>
+            <li>💯 Score: <span class="score">20</span></li>
+            <li>🏅 Highscore: <span class="highscore">0</span></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
