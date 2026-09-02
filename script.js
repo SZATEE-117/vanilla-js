@@ -6,6 +6,7 @@ let score;
 let highScore = 0;
 
 /* ===== ELEMENTS ===== */
+
 const body = document.body;
 const messageEl = document.querySelector(".message");
 const scoreEl = document.querySelector(".score");
@@ -18,6 +19,7 @@ const againBtn = document.querySelector(".again");
 const themeBtn = document.querySelector(".theme-toggle");
 
 /* ===== FUNCTIONS ===== */
+alert("Designed & developed by SZATEE CODE CRAFT.")
 const initGame = () => {
   score = 20;
   secretNumber = Math.trunc(Math.random() * 20) + 1;
