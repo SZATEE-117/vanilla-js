@@ -1,5 +1,5 @@
 "use strict";
-
+alert("Designed & developed by SZATEE CODE CRAFT.")
 /* ===== STATE ===== */
 let secretNumber;
 let score;
@@ -19,7 +19,7 @@ const againBtn = document.querySelector(".again");
 const themeBtn = document.querySelector(".theme-toggle");
 
 /* ===== FUNCTIONS ===== */
-alert("Designed & developed by SZATEE CODE CRAFT.")
+
 const initGame = () => {
   score = 20;
   secretNumber = Math.trunc(Math.random() * 20) + 1;
